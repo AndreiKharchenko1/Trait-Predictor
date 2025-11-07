@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="description" content="This project is ran by AndreiDNA. It works with raw data files in Ancestry, 23andme, myheritage formats to generate not only ethnicity estimates but also trait reports and predicted phenotype. 
+        This tool uses novel previously un-descovered methods for ethnic calculation, bayesian methods for phenotype prediction and polygenic risk score calculation. ">
+        <meta name="keywords" content="DRD1, DRD2, DRD3, DRD4, DRD5, Dopamine Receptor D2 gene, COMT, MAOA, warrior vs worrier, Yamnaya, EEF, European Neolithic Farmer, AndreiDNA, andreiDNA, andrei DNA, NOSHACOT, DNA, service, illustrativedna, illustrative DNA, TURKGEN, genome, genetics, trait predictor, genome analyzer">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://d3js.org/d3.v5.min.js"></script>
+        <script src="switch.js" defer></script>
+       
+        <script src="imputator.js" defer></script>
+        <script src="YDNA.js" defer></script>
+        <link rel="icon" href="https://i.imgur.com/4xZl7hh.png" type="image/x-icon">
+   
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Parent Imputator 2023 - AndreiDNA</title>
+        <link rel="stylesheet" href="styles.css" id="themeStylesheet">
+        
+    </head>
+<body>
+  <h2>You can access Trait Predictor here: <a href="https://andreikh.itch.io/password-for-trait-predictor">Trait Predictor</a></h2>
+     <h2>Sample Reports:</h2>
+    
+    <a href="https://andreikharchenko1.github.io/Altai-Neanderthal/ ">Result of an Altai neanderthal, version 9 from 3/18/2024</a> <br>
+    <a href="https://andreikharchenko1.github.io/R116_Roman/ ">Result of R116 - Roman Age Italian, version 9 from 3/27/2024</a> <br>  
+    <a href="https://andreikharchenko1.github.io/AndreiDNA/ ">Result of Anonymous Turk with Jewish and Caucasus roots (MyHeritage), version 14 from 7/15/2024</a> <br>
+    <a href="https://andreikharchenko1.github.io/Result-Modern-Egyptian/ ">Result of a modern Egyptian (AncestryDNA), version 14 from 7/15/2024</a> <br>
+    <a href="https://andreikharchenko1.github.io/CheddarMansDNA/">Result of Cheddar Man (Combined Kit), version 15_1 from 8/13/2024</a> <br>
+    <a href="https://andreikharchenko1.github.io/Mal-ta-boy/ ">Result of an Mal'ta boy - ancient north eurasian, version 15_1 from 8/13/2024</a> <br>
+     <a href="https://andreikharchenko1.github.io/VK549/ ">Result of an VK549 - Viking from Saarema, version 15_1 from 8/13/2024</a> <br>
+  <a href="https://creative-goldfish-greatly.ngrok-free.app/ ">Purchase a 3.85$ report with the latest version of Trait Predictor</a> <br>
+    <h2>AndreiDNA parent file imputation tool -- FREE! Watch tutorial.</h2>
+    <p> If you have the raw genome file of a child, and one of their parents, this tool can help reconstruct the genotype of the second parent</p>
+    <p>Child's File and Name:</p>
+    <input type="file" id="genomeFileChild" accept=".txt, .csv">
+    <input type="text" id="Childname" placeholder="Child Name">
+    <!-- For Parent -->
+    <!-- For Parent -->
+    <p>Parent1's File and Name:</p>
+    <input type="file" id="genomeFileParent" accept=".txt, .csv">
+    <input type="text" id="Parentname" placeholder="Parent Name">
+  
+    <button onclick="imputation()">Start Imputation</button>
+    <h4> File not working with GEDmatch? Watch the video below!</h4>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/QRPGDCZJrKM" frameborder="0" allowfullscreen></iframe>
+
+  <script>
+</script>
+    
+</body>
+</html>
